@@ -1,0 +1,471 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Бобёр Barbershop</title>
+  <!-- <link rel="preconnect" href="https://fonts.googleapis.com"> -->
+  <!-- <link
+    href="https://fonts.googleapis.com/css2?family=UnifrakturMaguntia&family=Oswald:wght@300;400;500;600;700&family=Raleway:wght@300;400;500&display=swap"
+    rel="stylesheet"> -->
+
+  <link rel="stylesheet" href="style/index.css">
+
+</head>
+
+<body>
+
+  <!-- NAV -->
+  <nav>
+    <a href="#">Inicio</a>
+    <a href="#about">Sobre mi</a>
+    <a href="#team">Equipo</a>
+    <a href="#price">Precios</a>
+    <a href="#works">Trabajos</a>
+    <a href="#contacts">Contactos</a>
+  </nav>
+
+  <!-- SOCIAL SIDEBAR -->
+  <div class="social-sidebar">
+    <a href="#" title="Instagram">I</a>
+    <a href="#" title="Tiktok">T</a>
+    <a href="#" title="WhatsApp">W</a>
+  </div>
+
+  <!-- HERO -->
+  <section id="hero">
+    <div class="scissors-hero">✂</div>
+    <div class="logo-main fade-in">El Club</div>
+    <div class="logo-sub fade-in fade-in-delay-1">Barbershop</div>
+    <a href="#contacts" class="btn-primary fade-in fade-in-delay-2">Reservar ahora</a>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about">
+    <span class="deco-scissors">✂</span>
+    <div class="section-header fade-in">
+      <h2 class="section-title">Sobre mi</h2>
+      <!-- <span class="section-num">/01</span> -->
+    </div>
+    <div class="about-inner">
+      <div class="about-text fade-in">
+        <p>Soy Edson, barbero profesional y fundador de El Club Barbería. Me especializo en ofrecer cortes modernos,
+          clásicos y personalizados, siempre cuidando cada detalle para que cada cliente no solo se vea bien, sino que
+          también se sienta seguro y cómodo.</p>
+        <p>Mi objetivo es brindar una experiencia de calidad, combinando técnica, estilo y un ambiente donde cada
+          persona pueda relajarse y salir con la mejor versión de sí mismo.</p>
+      </div>
+      <div class="img-placeholder fade-in fade-in-delay-1">
+        <!-- <span
+          style="opacity:0.4; font-family:'Oswald',sans-serif; letter-spacing:4px; font-size:12px;">BARBERSHOP</span>
+        <div style="position:absolute;inset:0;background:linear-gradient(135deg,#1a1a1a,#2c2c2c,#1a1a1a);"></div>
+        <div style="position:absolute;bottom:20px;right:20px;font-size:60px;opacity:0.06;">✂</div> -->
+        <img class="img-about" src="assets/images/about.jpg" alt="about">
+      </div>
+    </div>
+    <div class="section-divider"></div>
+  </section>
+
+  <!-- TEAM -->
+
+  <div class="benefits-section">
+
+    <!-- LEFT: barber image -->
+    <div class="barber-img-wrap">
+      <div class="barber-placeholder">
+        <!-- Barber figure -->
+        <div class="profile-box">
+          <img class="profile-img" src="assets/images/profile.png" alt="profile">
+        </div>
+
+        <!-- Ambient glow -->
+        <div
+          style="position:absolute;top:20%;left:30%;width:200px;height:200px;background:radial-gradient(circle,rgba(180,80,20,.18) 0%,transparent 70%);pointer-events:none;">
+        </div>
+      </div>
+    </div>
+
+    <!-- RIGHT: Content -->
+    <div id="team" class="benefits-content">
+      <span class="overline fade-up">Our Benefits</span>
+      <h2 class="benefits-title fade-up delay-1">Professional Barbercrop &amp; Hair Studio for Men and Woman</h2>
+      <p class="benefits-desc fade-up delay-2">One of the most awaited moments of the year is finally here. Bullfrog
+        presented his new fragrance, Agnostico On The Rocks.</p>
+
+      <diCv class="stats-grid">
+        <div class="stat-card fade-up delay-2">
+          <div class="stat-number"><span class="count" data-target="25">0</span><span class="stat-plus">+</span></div>
+          <div class="stat-label">Professional Barber</div>
+        </div>
+        <div class="stat-card fade-up delay-3">
+          <div class="stat-number"><span class="count" data-target="500">0</span><span class="stat-plus">+</span></div>
+          <div class="stat-label">More Than Success Stories</div>
+        </div>
+        <div class="stat-card fade-up delay-4">
+          <div class="stat-number"><span class="count" data-target="7">0</span><span class="stat-plus">+</span></div>
+          <div class="stat-label">Years of Experience</div>
+        </div>
+        <div class="stat-card fade-up delay-5">
+          <div class="stat-number"><span class="count" data-target="1200">0</span><span class="stat-plus">+</span></div>
+          <div class="stat-label">Happy Costumers</div>
+        </div>
+      </div>
+    </div>
+
+  </div>
+  <!-- <section id="team">
+    <div class="section-header fade-in">
+      <h2 class="section-title">Наша команда</h2>
+      <span class="section-num">/02</span>
+    </div>
+    <div class="team-grid">
+      <div class="team-card fade-in">
+        <div class="team-badge">TOP — BARBER STYLIST</div>
+        <div class="team-photo">
+          <div class="team-photo-bg" style="background: linear-gradient(160deg,#2a2a2a,#3d3030);"></div>
+          <div style="position:relative;z-index:2;font-size:90px;opacity:0.12;">✂</div>
+        </div>
+        <div class="team-info">
+          <div class="team-role">TOP — Barber Stylist</div>
+          <div class="team-name">Сергей Трофимов</div>
+          <div class="team-exp">Опыт: 7 лет</div>
+        </div>
+      </div>
+      <div class="team-card fade-in fade-in-delay-1">
+        <div class="team-photo">
+          <div class="team-photo-bg" style="background: linear-gradient(160deg,#252525,#30352a);"></div>
+          <div style="position:relative;z-index:2;font-size:90px;opacity:0.12;">✂</div>
+        </div>
+        <div class="team-info">
+          <div class="team-role">Barber Stylist</div>
+          <div class="team-name">Матвей Ефимов</div>
+          <div class="team-exp">Опыт: 3 года</div>
+        </div>
+      </div>
+      <div class="team-card fade-in fade-in-delay-2">
+        <div class="team-photo">
+          <div class="team-photo-bg" style="background: linear-gradient(160deg,#282828,#352a2a);"></div>
+          <div style="position:relative;z-index:2;font-size:90px;opacity:0.12;">✂</div>
+        </div>
+        <div class="team-info">
+          <div class="team-role">Barber Stylist</div>
+          <div class="team-name">Евгений Тарасов</div>
+          <div class="team-exp">Опыт: 5 лет</div>
+        </div>
+      </div>
+    </div>
+    <div class="section-divider"></div>
+  </section> -->
+
+  <!-- PRICE -->
+  <section id="price">
+    <div class="section-header fade-in">
+      <h2 class="section-title">Прайс</h2>
+      <span class="section-num">/03</span>
+    </div>
+    <div class="price-tabs fade-in">
+      <button class="price-tab active" data-tab="haircut">Стрижка</button>
+      <button class="price-tab" data-tab="beard">Борода</button>
+      <button class="price-tab" data-tab="extra">Дополнительные</button>
+      <button class="price-tab" data-tab="combo">Комплексы</button>
+    </div>
+
+    <div id="tab-haircut" class="price-content active fade-in">
+      <table class="price-table">
+        <thead>
+          <tr>
+            <th>Услуга</th>
+            <th>Барбер</th>
+            <th>Топ барбер</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Мужская стрижка</td>
+            <td>1 200 ₽</td>
+            <td>1 600 ₽</td>
+          </tr>
+          <tr>
+            <td>Студенческая стрижка</td>
+            <td>990 ₽</td>
+            <td>—</td>
+          </tr>
+          <tr>
+            <td>Стрижка машинкой</td>
+            <td>800 ₽</td>
+            <td>1 000 ₽</td>
+          </tr>
+          <tr>
+            <td>Детская стрижка</td>
+            <td>990 ₽</td>
+            <td>1 100 ₽</td>
+          </tr>
+          <tr>
+            <td>Бритьё головы</td>
+            <td>1 200 ₽</td>
+            <td>1 600 ₽</td>
+          </tr>
+          <tr>
+            <td>Стрижка-коррекция</td>
+            <td>1 600 ₽</td>
+            <td>1 600 ₽</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div id="tab-beard" class="price-content fade-in">
+      <table class="price-table">
+        <thead>
+          <tr>
+            <th>Услуга</th>
+            <th>Барбер</th>
+            <th>Топ барбер</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Коррекция бороды</td>
+            <td>700 ₽</td>
+            <td>900 ₽</td>
+          </tr>
+          <tr>
+            <td>Моделирование бороды</td>
+            <td>900 ₽</td>
+            <td>1 200 ₽</td>
+          </tr>
+          <tr>
+            <td>Бритьё бороды опасной бритвой</td>
+            <td>1 000 ₽</td>
+            <td>1 400 ₽</td>
+          </tr>
+          <tr>
+            <td>Укладка бороды</td>
+            <td>500 ₽</td>
+            <td>700 ₽</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div id="tab-extra" class="price-content fade-in">
+      <table class="price-table">
+        <thead>
+          <tr>
+            <th>Услуга</th>
+            <th>Цена</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Укладка волос</td>
+            <td>500 ₽</td>
+          </tr>
+          <tr>
+            <td>Тонирование бороды</td>
+            <td>700 ₽</td>
+          </tr>
+          <tr>
+            <td>Окрашивание</td>
+            <td>от 1 500 ₽</td>
+          </tr>
+          <tr>
+            <td>Восстановительная маска</td>
+            <td>600 ₽</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div id="tab-combo" class="price-content fade-in">
+      <table class="price-table">
+        <thead>
+          <tr>
+            <th>Комплекс</th>
+            <th>Барбер</th>
+            <th>Топ барбер</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Стрижка + Борода</td>
+            <td>1 700 ₽</td>
+            <td>2 200 ₽</td>
+          </tr>
+          <tr>
+            <td>Стрижка + Укладка</td>
+            <td>1 600 ₽</td>
+            <td>2 000 ₽</td>
+          </tr>
+          <tr>
+            <td>Стрижка + Борода + Укладка</td>
+            <td>2 000 ₽</td>
+            <td>2 600 ₽</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="section-divider"></div>
+  </section>
+
+  <!-- WORKS -->
+  <section id="works">
+    <div class="section-header fade-in">
+      <h2 class="section-title">Наши работы</h2>
+      <span class="section-num">/04</span>
+    </div>
+    <div class="works-slider fade-in">
+      <button class="slider-btn slider-prev" id="prev">&#8249;</button>
+      <div class="works-track" id="worksTrack">
+        <div class="work-card">
+          <div class="work-img">
+            <div class="work-img-bg" style="background:linear-gradient(160deg,#2a2a2a,#1a1a1a);"></div>
+            <div class="work-caption">Стрижка машинкой<br>+ Стрижка бороды и усов</div>
+          </div>
+        </div>
+        <div class="work-card">
+          <div class="work-img">
+            <div class="work-img-bg" style="background:linear-gradient(160deg,#242424,#1e2a1e);"></div>
+            <div class="work-caption">Стрижка + Моделирование<br>бороды</div>
+          </div>
+        </div>
+        <div class="work-card">
+          <div class="work-img">
+            <div class="work-img-bg" style="background:linear-gradient(160deg,#1e1e1e,#2a2020);"></div>
+            <div class="work-caption">Стрижка на ножницах +<br>Моделирование бороды</div>
+          </div>
+        </div>
+        <div class="work-card">
+          <div class="work-img">
+            <div class="work-img-bg" style="background:linear-gradient(160deg,#222222,#1a1a2a);"></div>
+            <div class="work-caption">Стрижка машинкой +<br>Моделирование бороды</div>
+          </div>
+        </div>
+        <div class="work-card">
+          <div class="work-img">
+            <div class="work-img-bg" style="background:linear-gradient(160deg,#2a2016,#1a1a1a);"></div>
+            <div class="work-caption">Классическая стрижка +<br>Коррекция бороды</div>
+          </div>
+        </div>
+        <div class="work-card">
+          <div class="work-img">
+            <div class="work-img-bg" style="background:linear-gradient(160deg,#1e2020,#2a2a1e);"></div>
+            <div class="work-caption">Фейд + Моделирование<br>бороды</div>
+          </div>
+        </div>
+      </div>
+      <button class="slider-btn slider-next" id="next">&#8250;</button>
+    </div>
+    <div class="section-divider"></div>
+  </section>
+
+  <!-- CONTACTS -->
+  <section id="contacts">
+    <div class="section-header fade-in">
+      <h2 class="section-title">Контакты</h2>
+      <span class="section-num">/05</span>
+    </div>
+    <div class="contacts-inner">
+      <div class="fade-in">
+        <div class="contact-item"><a href="tel:+79656370907">+7 965 637-09-07</a></div>
+        <div class="contact-item"><a href="mailto:bobermsk@info.ru">bobermsk@info.ru</a></div>
+        <div class="contacts-social">
+          <a href="#">&#9678;</a>
+          <a href="#">V</a>
+          <a href="#">T</a>
+          <a href="#">W</a>
+        </div>
+        <a href="#contacts" class="btn-primary" style="margin-top:24px;">Записаться онлайн</a>
+      </div>
+      <div class="fade-in fade-in-delay-1">
+        <div class="contacts-tagline">Добро<br>пожаловать на<br>мужскую<br>территорию</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <span>© 2025 ООО «Бобёр»</span>
+    <a href="#">Политика конфиденциальности</a>
+  </footer>
+
+  <script>
+    // Fade in on scroll
+    const faders = document.querySelectorAll('.fade-in');
+    const obs = new IntersectionObserver((entries) => {
+      entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('visible'); obs.unobserve(e.target); } });
+    }, { threshold: 0.12 });
+    faders.forEach(el => obs.observe(el));
+    // Hero items visible immediately
+    document.querySelectorAll('#hero .fade-in').forEach((el, i) => {
+      setTimeout(() => el.classList.add('visible'), 200 + i * 200);
+    });
+
+    // Price tabs
+    document.querySelectorAll('.price-tab').forEach(tab => {
+      tab.addEventListener('click', () => {
+        document.querySelectorAll('.price-tab').forEach(t => t.classList.remove('active'));
+        document.querySelectorAll('.price-content').forEach(c => c.classList.remove('active'));
+        tab.classList.add('active');
+        document.getElementById('tab-' + tab.dataset.tab).classList.add('active');
+      });
+    });
+
+    // Works slider
+    const track = document.getElementById('worksTrack');
+    let sliderIdx = 0;
+    const visibleCards = () => window.innerWidth < 600 ? 1 : window.innerWidth < 900 ? 2 : 4;
+    function updateSlider() {
+      const cards = track.querySelectorAll('.work-card');
+      const total = cards.length;
+      const vis = visibleCards();
+      const maxIdx = total - vis;
+      sliderIdx = Math.max(0, Math.min(sliderIdx, maxIdx));
+      const cardW = cards[0].offsetWidth + 16;
+      track.style.transform = `translateX(-${sliderIdx * cardW}px)`;
+    }
+    document.getElementById('prev').addEventListener('click', () => { sliderIdx--; updateSlider(); });
+    document.getElementById('next').addEventListener('click', () => { sliderIdx++; updateSlider(); });
+    window.addEventListener('resize', updateSlider);
+    // 
+    const els = document.querySelectorAll('.fade-up');
+    const io = new IntersectionObserver(entries => {
+      entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('visible'); io.unobserve(e.target); } });
+    }, { threshold: 0.15 });
+    els.forEach(el => io.observe(el));
+
+    // Count-up animation
+    function animateCount(el) {
+      const target = +el.dataset.target;
+      const duration = 1800;
+      const step = 16;
+      const increment = target / (duration / step);
+      let current = 0;
+      const timer = setInterval(() => {
+        current += increment;
+        if (current >= target) { current = target; clearInterval(timer); }
+        el.textContent = Math.floor(current).toLocaleString();
+      }, step);
+    }
+
+    const countEls = document.querySelectorAll('.count');
+    const countObs = new IntersectionObserver(entries => {
+      entries.forEach(e => {
+        if (e.isIntersecting) {
+          setTimeout(() => animateCount(e.target), 400);
+          countObs.unobserve(e.target);
+        }
+      });
+    }, { threshold: 0.5 });
+    countEls.forEach(el => countObs.observe(el));
+
+    // Trigger immediately since it's visible on load
+    setTimeout(() => {
+      els.forEach(el => el.classList.add('visible'));
+      countEls.forEach(el => animateCount(el));
+    }, 300);
+  </script>
+</body>
+
+</html>
